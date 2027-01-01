@@ -1,0 +1,9 @@
+# These give access to your inbox
+credentials.json
+token.json
+token.pickle
+
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
